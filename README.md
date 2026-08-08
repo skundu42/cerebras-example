@@ -1,8 +1,20 @@
-# Cerebras Inference Quickstart
+# Cerebras Inference
 
-A progressive Jupyter notebook that shows how to build with [Cerebras Inference](https://inference-docs.cerebras.ai/). Choose any model available on your account (default: `zai-glm-4.7`).
+A teaching demo (Jupyter notebook + smoke scripts) for building with [Cerebras Inference](https://inference-docs.cerebras.ai/). Choose any model available on your account (default: `zai-glm-4.7`).
 
-Cerebras serves OpenAI-compatible chat APIs at wafer-scale speed. This demo uses the official Python SDK and one OpenAI-compat side-by-side cell.
+## What is Cerebras?
+
+[Cerebras](https://cerebras.ai/) is an AI hardware and cloud company built around the **Wafer-Scale Engine (WSE)** — effectively an entire silicon wafer used as one giant AI processor, instead of stitching together many small GPUs.
+
+That design is aimed at **very fast inference**: generating tokens with low latency so chat, coding assistants, voice, and agents feel interactive. Cerebras says their systems can be up to ~15× faster than typical GPU inference for supported workloads (real speed depends on model and traffic).
+
+**Cerebras Inference** is the developer-facing API/cloud product:
+
+- OpenAI-compatible chat APIs (`https://api.cerebras.ai/v1`)
+- Hosted frontier / open models (e.g. `zai-glm-4.7`, `gpt-oss-120b`, `gemma-4-31b`)
+- Features you’ll use in apps: streaming, tool calling, structured outputs, reasoning controls
+- Get a key at [cloud.cerebras.ai](https://cloud.cerebras.ai/) · docs at [inference-docs.cerebras.ai](https://inference-docs.cerebras.ai/)
+
 
 ## What you'll learn
 
